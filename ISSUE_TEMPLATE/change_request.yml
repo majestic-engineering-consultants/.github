@@ -1,0 +1,29 @@
+name: Change request
+description: A new feature or a change to how something works
+labels: ["change-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Staff notes are collected first. A change request is only approved after the current version works without issues.
+  - type: textarea
+    id: need
+    attributes:
+      label: What is needed?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why? Which work does it save or improve?
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - Low
+        - Medium
+        - High
+        - Urgent (blocks daily work)
